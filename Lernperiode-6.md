@@ -247,10 +247,10 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] Cisco Test Section 3, min. 60 Punkte (45 min)
-- [ ] Cisco Section 4 weitermachen (60 min)
-- [ ] Preis-Tracker: Preis als Zahl in Datei speichern (60 min)
-- [ ] Preis-Tracker: GitHub-Repo mit README (40 min)
+- [x] Cisco Test Section 3, min. 60 Punkte (45 min)
+- [x] Cisco Section 4 weitermachen (60 min)
+- [x] Preis-Tracker: Preis als Zahl in Datei speichern (60 min)
+- [x] Preis-Tracker: GitHub-Repo mit README (40 min)
 
 
 #### Tagesreflexion
@@ -261,7 +261,7 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
-...Ihr Text...
+Heute habe ich endlich den Test von Section 3 im Cisco-Kurs gemacht. Danach habe ich mit Section 4 weitergemacht und noch am Preis-Tracker gearbeitet. Nächstes Mal will ich mich vor allem auf Cisco konzentrieren und Section 4 fertig machen, das Projekt kommt dafür weniger dran.
 
 ### Planung 11.12.2026
 <!--
@@ -274,9 +274,10 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
+- [ ] Cisco Section 4 weitermachen (60 min)
+- [ ] Cisco Section 4 fertig durcharbeiten (60 min)
+- [ ] Cisco Test Section 4, min. 60 Punkte (45 min)
+- [ ] Preis-Tracker: kleine Verbesserung einbauen (30 min)
 
 
 #### Tagesreflexion
