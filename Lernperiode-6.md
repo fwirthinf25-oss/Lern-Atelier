@@ -274,10 +274,10 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] Cisco Section 4 weitermachen (60 min)
-- [ ] Cisco Section 4 fertig durcharbeiten (60 min)
-- [ ] Cisco Test Section 4, min. 60 Punkte (45 min)
-- [ ] Preis-Tracker: kleine Verbesserung einbauen (30 min)
+- [x] Cisco Section 4 fertig durcharbeiten (60 min)
+- [x] Cisco Python Essentials 1 Final Exam, min. 60 % (45 min)
+- [x] Cisco Python Essentials 2 beginnen (45 min)
+- [x] Preis-Tracker weiterarbeiten (30 min)
 
 
 #### Tagesreflexion
@@ -288,7 +288,7 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
-...Ihr Text...
+Heute habe ich das Final Exam von Python Essentials 1 bei Cisco gemacht und 83 % erreicht. Damit habe ich den ganzen Kurs abgeschlossen. Danach habe ich direkt mit Python Essentials 2 angefangen. Am Preis-Tracker habe ich auch noch ein wenig weitergearbeitet.
 
 ### Planung 18.12.2026
 <!--
@@ -301,9 +301,10 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
+- [ ] Cisco Python Essentials 2, Modul 1 weitermachen (60 min)
+- [ ] Cisco Python Essentials 2, Test Modul 1, min. 60 Punkte (45 min)
+- [ ] Preis-Tracker weiterarbeiten (30 min)
+- [ ] Reflexion zur ganzen Lernperiode schreiben (30 min)
 
 
 #### Tagesreflexion
