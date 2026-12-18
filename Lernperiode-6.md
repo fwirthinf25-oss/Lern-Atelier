@@ -89,7 +89,6 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
-...Ihr Text...
 Heute habe ich meine Grobplanung mit Zielen und Tagesplanungen erstellt. Danach habe ich in Python Essentials 1 von Cisco Networking Academy mit Section 2 weitergemacht und die Abschnitte 2.1 bis 2.6 durchgearbeitet. Zum Schluss habe ich den Test von Section 2 gemacht. Nächstes Mal mache ich mit Section 3 weiter.
 
 <!--
@@ -164,9 +163,7 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
+Der Unterricht ist an diesem Tag ausgefallen.
 
 
 #### Tagesreflexion
@@ -177,7 +174,7 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
-...Ihr Text...
+Keine Reflexion, weil kein Unterricht war.
 
 ### Planung 20.11.2026
 <!--
@@ -301,10 +298,11 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] Cisco Python Essentials 2, Modul 1 weitermachen (60 min)
+- [x] Preis-Tracker weiterarbeiten (ca. 70 % der Zeit)
+- [x] Python Essentials 1 repetieren: schauen, was ich mir merken konnte (30 min)
+- [x] Cisco Python Essentials 2, 1.2-1.4 durcharbeiten
 - [ ] Cisco Python Essentials 2, Test Modul 1, min. 60 Punkte (45 min)
-- [ ] Preis-Tracker weiterarbeiten (30 min)
-- [ ] Reflexion zur ganzen Lernperiode schreiben (30 min)
+- [x] Reflexion zur ganzen Lernperiode schreiben
 
 
 #### Tagesreflexion
@@ -315,7 +313,7 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
-...Ihr Text...
+Heute habe ich die meiste Zeit am Preis-Tracker gearbeitet, etwa 70 %. Das war mehr als geplant. Danach habe ich etwa 30 Minuten geschaut, was ich mir von Python Essentials 1 gut merken konnte. Zum Schluss habe ich in Python Essentials 2 die Abschnitte 1.2 bis 1.4 gemacht. Für den Test von Modul 1 hat es darum nicht mehr gereicht.
 
 
 ## Lernperiode Reflexion
@@ -327,5 +325,5 @@ Zukunft mit aus dieser Lernperiode?
 Umfang: 100 - 200 Wörter (ungefähr 6 - 12 Sätze)
 -->
 
-...Ihr Text...
+In dieser Lernperiode wollte ich Python Essentials 1 abschliessen. Das habe ich geschafft, beim Final Exam hatte ich 83 %. Danach konnte ich sogar noch mit Python Essentials 2 anfangen. Am Anfang habe ich gemerkt, dass ich mir beim reinen Durchlesen nicht so viel merken kann. Darum habe ich neben dem Kurs mit eigenen Projekten angefangen. Zuerst habe ich eine App für ÖV-Abfahrten gemacht und danach einen Preis-Tracker, der den Preis von RAM auf alternate.ch ausliest. Mein grösstes Lernresultat ist, dass ich Python jetzt in einem eigenen Projekt anwenden kann, zum Beispiel um Daten von einer API oder einer Webseite zu holen. Nicht jeder Tag lief nach Plan, einmal ging es mir nicht gut und einmal ist der Unterricht ausgefallen. Für die nächste Lernperiode nehme ich mit, dass ich Kurs und Projekt zusammen mache, weil ich so mehr lerne.
 
